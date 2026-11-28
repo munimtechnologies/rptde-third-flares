@@ -11,7 +11,14 @@ repeating partial disruption), a third flare should have followed about one sepa
 before any data were looked at, whether those third flares came, using forced photometry on every
 public ZTF difference image of the four positions from 2018 to 2026.
 
+**Closest prior work (amendment, 2026-11-28):** [Quintin et al. 2026](https://arxiv.org/abs/2511.19016)
+(Table 2) already inspected the ZTF light curves at the predicted third-peak dates and flagged
+AT2019baf and AT2020acka "No" and AT2019ehz and AT2021uqv "Hints", without limits or a stated test.
+We missed this when freezing; see `AMENDMENT-2026-11-28-prior-work.md`. Our test adds a
+pre-registered quantitative grade, flux limits and later windows; the test itself is unchanged.
+
 - `PREREGISTRATION.md`: question, gates, outcomes and interpretation, frozen 2026-11-27.
+- `AMENDMENT-2026-11-28-prior-work.md`: prior work missed at freezing (written before the job ran).
 - `rpt_grade.py`: the grading rules (standard library only); `test_rpt_grade.py`: unit tests on
   synthetic light curves.
 - `job.py`: downloads ZTF difference-image cutouts from IRSA, fits the PSF at each position, grades.
